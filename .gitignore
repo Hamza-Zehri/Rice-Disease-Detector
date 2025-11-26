@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+.venv/
+.env
+
+# Compiled Python files
+__pycache__/
+*.pyc
+*.pyd
+
+# Build/Distro files
+dist/
+build/
+
+# Jupyter/Editor files (Optional, but recommended)
+.ipynb_checkpoints
+.idea/
+*.swp

@@ -2,7 +2,7 @@
 title: Rice Disease Detector
 emoji: 🌾
 colorFrom: green
-colorTo: lime
+colorTo: gray  # <--- Change 'lime' to 'green' (or 'blue', 'pink', 'gray', etc.)
 sdk: gradio
 app_file: app.py
 pinned: false
